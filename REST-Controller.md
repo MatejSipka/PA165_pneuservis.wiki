@@ -48,15 +48,15 @@ Http Code: 200 OK
 
 Request: ```POST /pa165/rest/persons/{id} ```
 
-Create new order resource  
+Create new person resource  
 Http Code: 201 CREATED
 
 Request: ```PUT /pa165/rest/persons/{id} ```
 
-Update order resource  
+Update person resource  
 Http Code: 201 CREATED
 
 Request: ```DELETE /pa165/rest/persons/{id} ```
 
-Delete order resource  
+Delete person resource  
 Http Code: 204 NO CONTENT
