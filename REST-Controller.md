@@ -7,6 +7,7 @@
 Request: ```GET /pa165/rest/orders ```
 
 Return orders collection
+
 Http Code: 200 OK
 
 Request: ```GET /pa165/rest/orders/{id} ```
